@@ -1,5 +1,5 @@
 # Student Grade Calculator
-# Name: Your Name
+# Name: Sumit Sanjay Bote
 # Week 2 Project
 
 def calculate_grade(avg):
