@@ -1,12 +1,12 @@
-# 🎓 Student Grade Calculator
+#  Student Grade Calculator
 
-## 📌 Project Description
+## Project Description
 This project is a Python-based Student Grade Calculator developed as part of Week 2 (Control Flow & Data Structures).  
 It allows users to input multiple student records, calculate grades, and display class statistics.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Understand conditional statements (if/elif/else)
 - Learn loops (for, while)
 - Use lists to store data
@@ -15,7 +15,7 @@ It allows users to input multiple student records, calculate grades, and display
 
 ---
 
-## ⚙️ Features
+##  Features
 ✔ Input multiple students  
 ✔ Validate marks (0–100)  
 ✔ Calculate average marks  
@@ -27,7 +27,7 @@ It allows users to input multiple student records, calculate grades, and display
 
 ---
 
-## 🧠 Concepts Used
+##  Concepts Used
 - Conditional Statements  
 - Loops (for loop, while loop)  
 - Lists  
@@ -36,12 +36,12 @@ It allows users to input multiple student records, calculate grades, and display
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python 3  
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 # Open terminal
@@ -51,5 +51,4 @@ cd week2-grade-calculator
 python grade_calculator.py
 
 
-## 📸 Screenshot
-![Output Screenshot](week2.png)
+
